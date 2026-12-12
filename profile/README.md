@@ -1,11 +1,12 @@
 # SymJ
 
-SymJ is a Julia ecosystem for symbolic mathematics, centered on a computer algebra system written in Julia.
+SymJ is a Julia package for symbolic mathematics, inspired by SymPy, but written in Julia with the assistance of Claude Code.
 
-- [SymJ.jl](https://github.com/jverzani/SymJ.jl) is the core computer algebra system, with symbolic expressions, simplification, differentiation, equation solving, and more.
-- [RischIntegrate.jl](https://github.com/jverzani/RischIntegrate.jl) provides symbolic integration using the Risch algorithm and extensions, working with Julia symbolic types that support TermInterface.
+- [SymJ.jl](https://github.com/SymJ-jl/SymJ.jl) is the core computer algebra system, with symbolic expressions, simplification, differentiation, equation solving, and more.
+- [SymJIntegrate.jl](https://github.com/SymJ-jl/SymJIntegrate.jl) provides symbolic integration for SymJ, combining SymJOSR and RischIntegrate.
+- [SymJOSR.jl](https://github.com/SymJ-jl/SymJOSR.jl) brings [OpenSymbolicRules](https://github.com/OpenSymbolicRules) rule sets, including RUBI integration rules, to SymJ.
+- [RischIntegrate.jl](https://github.com/SymJ-jl/RischIntegrate.jl) provides symbolic integration using the Risch algorithm and extensions for TermInterface-compatible expressions.
 - [GruntzLimit.jl](https://github.com/SymJ-jl/GruntzLimit.jl) computes symbolic limits using the Gruntz algorithm for TermInterface-compatible expressions.
-- [SymJOSR.jl](https://github.com/SymJ-jl/SymJOSR.jl) brings OpenSymbolicRules rule sets, including RUBI integration rules, to SymJ.
-- [SymJIntegrate.jl](https://github.com/SymJ-jl/SymJIntegrate.jl) provides symbolic integration for SymJ, combining RischIntegrate and SymJOSR.
 
-SymJ.jl and RischIntegrate.jl are currently hosted under jverzani and are planned to move to this organization.
+
+
